@@ -1,0 +1,43 @@
+logging:
+  level:
+    com.example: DEBUG
+    org.springframework.security: TRACE
+    root: WARN
+    web: INFO
+server:
+  port: 9000
+spring:
+  datasource:
+    driverClassName: org.h2.Driver
+    password: ''
+    url: jdbc:h2:mem:testdb
+    username: sa
+  h2:
+    console:
+      enabled: false
+  jpa:
+    database-platform: org.hibernate.dialect.H2Dialect
+    defer-datasource-initialization: true
+    generate-ddl: true
+  sql:
+    init:
+      encoding: UTF-8
+token:
+  expirationms: 3600000
+  secret:
+    privateKey: MIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQDL4DsxZzHkFtiOfJoQjH0b4SEHOiAv75aLhxCAlCSr8voAYibVicFCqMci1VvjCWr2wf+aho2oFecs+pk0s5IKXCerVl9kDowjlFc53ggCPKtcY37ZdnGmWIqsKLjhFkdDCC5akvhLGC/SA37zzjUoJ95GPgzQwQbCkVOZ+TiEQ9GqKWTcg3Q0NCDYtmKXRf5W36s9LtMPnG8pI5ypz76xqJgplcY9rKlRLQ5JU/AMevK9zoB1IeDe53sGShYzsSzwRHTDAzdnIjeaGwhCRYxw4MrCi6qZc+vxS6HSYOao+/0HrzkqItwRfBzHCooMV5XglGulK3We8yFJ1Ehe9kLNAgMBAAECggEAMqfSnUpKK6V/hhuwffciKLitp6mKEM8DRUS4VXI5kF2tP0Yj5v+0vJbJ7746d/VBlfEKzL6s2LwkddkIEv+hBCD0nE44Ili4+igj6hVgQQoI+8oe3PJgd5fdULxHf2m1KBMSzV9iAOqQCyriMrqkG4eYYzSMo5uqTdKlBodVQwtSrv4UhLp4G/tbrWgfxxP6r8vhP0D63vbuyqhfODdOYcvxMjJOckfVhAuWVvBRd0XB+EG4LBaXD6e01glUJ/uRzg/fIcKWQBH84zyqqzscVow7oS+WOP5UEpAs2KpthMfmLvSPPXffK/NZcmxZM7MAgMkRPcLDXcZVRiV1qU7JkwKBgQD7xuOGgzTA1X0Kt44v3f/KoE5li7m0RIDhQmgfMs7ojzqFSlWH9L4sfqaj72j/i77WtMc5X0CKLhW+3t9xt4BurDuy6+5w9JqHGhXyW13ho8kqkSshDx9Vgjd5uOI1SZzBPWE+OgoY/Ueirof0EdTjgBpuDmQTcKh4/efKPAMluwKBgQDPS6i7jW6aHUBrJZn4pUPAzwdrC5O6W51Cjg2U3WWF2fL1krABNq61e/wboDCoXRc+LJRY5JzsqVbrVIbR9luuitEz04xaLeLx9+0otNfv0thgKSbBK11ByJW36fb1fYDgw/MHVXN49ofLVv+Hrd2GMfKk8kUI/BMAtNZOEGQtFwKBgQDxnouI8e81Q2utVjvIqgYowTCa+L0tRzRbeGwNzKeNvK4PbieownGip6Rp3H5qBwUMbQ5ne4anVNSfiKjsK4rAKt9btFjt439MOfdnztDIknKiPBAkuKt8VuvAD3JeaxdYxvvESNSZ6K7PayijTF1+OdijV4Ioucuj2R6REIiAswKBgAl3ihguqFtvdI6wI+0AFy0KB2uzFqcPIgp1FFe1GLrZLkhaz6Duj2IIbIYSdcZqofIb9RZuMmB4h1it/o4+MwewnUdBpQpFSDUGvpT6VVZFic4ycuulgFfNwlCo5bdmaOla6ZFvLJvcnm0B5x+aKCDFzTANRGvZn0CMAbGE/B43AoGAVYf8TkG8VPcAHyd7t4obhLvaNVv2FjvF2caJ3NdIktjnvpGT7iJU8j96W4cnbjnvlPE5NbGnwrBaN5LUWaIUi6OgpCIOqrycARWvpJs68zb3V/KiOoqyrAe2qpN14en3GDcSuJUXB1YOkalV5qiuWsRpcxFxjTUoJa2kGxD/wOI=
+
+user-store:
+  users:
+    - email: david.brown@users.com
+      password: password
+      role: ROLE_USER
+      name: David Brown
+    - email: robert.martinez@users.com
+      password: password
+      role: ROLE_USER
+      name: Robert Martinez
+    - email: admin.manager@users.com
+      password: password
+      role: ROLE_ADMIN
+      name: Admin Manager

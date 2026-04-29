@@ -1,0 +1,31 @@
+spring:
+  application:
+    name: shipping-service
+  datasource:
+    url: jdbc:h2:mem:shippingdb
+    username: sa
+    password: password
+    driverClassName: org.h2.Driver
+  jpa:
+    database-platform: org.hibernate.dialect.H2Dialect
+    hibernate.ddl-auto: none
+  h2:
+    console.enabled: true
+
+server:
+  port: 8090
+
+token:
+  secret:
+    publicKey: MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAy+A7MWcx5BbYjnyaEIx9G+EhBzogL++Wi4cQgJQkq/L6AGIm1YnBQqjHItVb4wlq9sH/moaNqBXnLPqZNLOSClwnq1ZfZA6MI5RXOd4IAjyrXGN+2XZxpliKrCi44RZHQwguWpL4Sxgv0gN+8841KCfeRj4M0MEGwpFTmfk4hEPRqilk3IN0NDQg2LZil0X+Vt+rPS7TD5xvKSOcqc++saiYKZXGPaypUS0OSVPwDHryvc6AdSHg3ud7BkoWM7Es8ER0wwM3ZyI3mhsIQkWMcODKwouqmXPr8Uuh0mDmqPv9B685KiLcEXwcxwqKDFeV4JRrpSt1nvMhSdRIXvZCzQIDAQAB
+
+logging:
+  level:
+    root: INFO
+#    org.springframework.security: TRACE
+
+eureka:
+  client:
+    serviceUrl:
+      defaultZone: http://localhost:8761/eureka/
+
